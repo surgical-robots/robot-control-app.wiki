@@ -1,1 +1,1 @@
-[TelSurge Documentation | TelSurge Documentation]
+* [[TelSurge Documentation|TelSurge Documentation]]
